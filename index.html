@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ashwin Chidambaram — Cluster Trainer at Ramraj Cotton. Practical, measurable workplace learning rooted in HRD psychology.">
+  <meta name="theme-color" content="#f3f0ea">
+  <title>Ashwin Chidambaram — Psychology · Learning · Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f3f0ea;--ink:#20211f;--muted:#77766f;--line:#d9d5cc;--accent:#9b593e;--dark:#222421;--white:#fffefa;--serif:Georgia,serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(243,240,234,.92);backdrop-filter:blur(14px);z-index:20}.brand{font:800 13px "Manrope";letter-spacing:.12em}.navlinks{display:flex;gap:26px;font-size:12px;color:#55564f}.navlinks a:hover,.textlink:hover{color:var(--accent)}.menu{display:none;background:none;border:0;font-size:24px}
+    .progress{position:fixed;inset:0 0 auto;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:30;pointer-events:none}
+    .eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}.hero{min-height:660px;display:grid;grid-template-columns:1.1fr .9fr;gap:7%;align-items:center;padding:76px 0 88px}.hero h1{font:500 clamp(52px,7.4vw,100px)/.99 "Manrope";letter-spacing:-.075em;margin:24px 0 20px}.hero h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.07em}.hero-sub{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#686860;line-height:1.8}.hero-sub .keep-case{text-transform:none}.hero-copy{max-width:520px;color:#66665f;font-size:16px;line-height:1.8;margin:24px 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 20px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;border:1px solid var(--ink);transition:.25s}.btn.primary{background:var(--ink);color:var(--white)}.btn:hover{transform:translateY(-3px);background:var(--accent);border-color:var(--accent);color:white}.portrait-wrap{position:relative;max-width:420px;justify-self:end;width:100%}.portrait{aspect-ratio:4/5;background:linear-gradient(145deg,#d8d1c5,#bcb3a5);overflow:hidden;position:relative}.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}.portrait-note{position:absolute;bottom:-18px;left:-38px;background:var(--white);padding:17px 20px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 8px 30px #0000000c}
+    .ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;white-space:nowrap;color:#8b887f;font:500 12px "Manrope";letter-spacing:.2em}.ticker-track{display:flex;width:max-content;animation:marquee 40s linear infinite}.ticker-group{display:flex;flex:none;justify-content:space-around;min-width:100vw}.ticker.reverse .ticker-track{animation-direction:reverse}section+.ticker{border-top:0}.ticker span{margin:0 28px}.ticker b{color:var(--accent);font-weight:500}@keyframes marquee{to{transform:translateX(-50%)}}
+    section{padding:112px 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:.35fr 1fr;gap:4%;margin-bottom:52px}.section-no{font-size:11px;letter-spacing:.16em;color:var(--accent);padding-top:12px}.section-head h2{font:500 clamp(36px,5vw,64px)/1.06 "Manrope";letter-spacing:-.06em;margin:0;max-width:780px}.section-head h2 em{font-family:var(--serif);font-weight:400}.lead{font:400 clamp(21px,2.5vw,31px)/1.45 var(--serif);max-width:760px;margin:0 0 26px}.bodycopy{font-size:14px;line-height:1.95;color:#696961;max-width:760px}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:start}.about-aside{border-top:1px solid var(--ink);padding-top:17px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#77766f}.focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:54px}.focus-card{border:1px solid var(--line);padding:28px;min-height:220px;transition:.3s;background:#f7f5f0}.focus-card:hover{transform:translateY(-6px);border-color:#aaa196}.focus-card .num{font:italic 24px var(--serif);color:var(--accent)}.focus-card h3{font:600 19px "Manrope";letter-spacing:-.04em;margin:28px 0 12px}.focus-card p,.project p{font-size:13px;line-height:1.8;color:#77766f;margin:0}
+    .experience-list{display:grid;gap:18px}.experience-card{display:grid;grid-template-columns:minmax(220px,.42fr) 1fr;background:var(--white);border:1px solid var(--line);transition:border-color .3s}.experience-card:hover{border-color:#aaa196}.experience-media{min-height:250px;display:flex;align-items:center;justify-content:center;padding:24px;background:#e5e0d7;overflow:hidden;position:relative}.experience-card:nth-child(3n+2) .experience-media{background:#d9ded8}.experience-card:nth-child(3n) .experience-media{background:#e4d9d1}.experience-media .art-type{font-size:clamp(25px,2.7vw,34px)}.experience-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.experience-body{padding:30px 32px 26px;min-width:0}.date{font-size:11px;color:var(--accent);letter-spacing:.08em}.experience-card h3{font:600 22px "Manrope";margin:12px 0 7px;letter-spacing:-.04em}.company{font-size:12px;color:#66665f;margin-bottom:14px;line-height:1.6}.experience-body p{font-size:13px;color:#66665f;line-height:1.8;max-width:680px;margin:0}
+    details{margin-top:22px;border-top:1px solid var(--line)}summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0 4px;cursor:pointer;list-style:none;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:color .25s}summary::-webkit-details-marker{display:none}summary:after{content:"+";font:400 22px/1 "Manrope";color:var(--accent)}details[open] summary:after{content:"−"}summary:hover{color:var(--accent)}details ul{margin:14px 0 6px;padding-left:18px;max-width:680px;font-size:13px;line-height:1.8;color:#66665f}details li+li{margin-top:8px}details li::marker{color:var(--accent)}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--white);border:1px solid var(--line);transition:.3s}.project:hover{transform:translateY(-5px)}.project-art{height:250px;display:flex;align-items:center;justify-content:center;padding:28px;background:#e5e0d7;overflow:hidden}.project:nth-child(2) .project-art{background:#d9ded8}.project:nth-child(3) .project-art{background:#e4d9d1}.art-type{font:500 clamp(27px,4vw,48px)/1.05 "Manrope";letter-spacing:-.07em;text-align:center;color:#353631}.art-type em{font-family:var(--serif);font-weight:400}.project-content{padding:25px}.project-meta{font-size:9px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);margin-bottom:12px}.project h3{font:600 21px "Manrope";letter-spacing:-.04em;margin:0 0 10px}
+    .subhead{font:500 clamp(26px,3vw,38px)/1.1 "Manrope";letter-spacing:-.05em;margin:84px 0 30px}.subhead em{font-family:var(--serif);font-weight:400}.award{display:grid;grid-template-columns:.35fr 1.65fr;gap:4%;padding:28px 0;border-top:1px solid var(--line)}.award:last-child{border-bottom:1px solid var(--line)}.award h4{font:600 19px/1.35 "Manrope";letter-spacing:-.04em;margin:0 0 7px}.award p{font-size:13px;line-height:1.8;color:#66665f;max-width:760px;margin:0}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.edu{padding:27px;border:1px solid var(--line)}.edu .tag{font-size:10px;color:var(--accent);letter-spacing:.14em;text-transform:uppercase}.edu h3{font:600 20px "Manrope";margin:17px 0 7px}.edu p{font-size:13px;line-height:1.7;color:#77766f;margin:0}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{display:flex;flex-direction:column;padding:26px;border:1px solid var(--line);background:#f7f5f0;transition:border-color .3s;min-width:0}.cert:hover{border-color:#aaa196}.cert h3{font:600 17px/1.35 "Manrope";letter-spacing:-.02em;margin:14px 0 8px}.cert p{margin:0;font-size:12px;line-height:1.7;color:#66665f}.cert .cert-id{font-size:11px;margin-top:8px;overflow-wrap:anywhere;font-variant-ligatures:none}.nowrap{white-space:nowrap}.cert .cert-skills{margin-top:auto;padding-top:18px}.cert .cert-skills span{display:block;border-top:1px solid var(--line);padding-top:14px}
+    .quote-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}.quote{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:36px;padding:36px;background:var(--white);border:1px solid var(--line)}.quote blockquote{margin:0;font:italic 400 17px/1.75 var(--serif);color:#3f403b}.quote.short blockquote{font-size:clamp(21px,2.2vw,27px);line-height:1.5}.quote figcaption{border-top:1px solid var(--ink);padding-top:18px;font-size:10px;line-height:1.9;letter-spacing:.12em;text-transform:uppercase;color:#66665f}.quote figcaption b{display:block;font-size:11px;color:var(--accent)}
+    .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.skill{padding:18px;border-top:1px solid var(--ink);font-size:13px;color:#55564f}
+    .contact{background:var(--dark);color:#f6f3ed;border:0}.contact .section-no,.contact .eyebrow{color:#d5a48c}.contact .section-head h2{max-width:800px}.contact-copy{font:400 clamp(22px,3vw,34px)/1.4 var(--serif);max-width:760px;color:#d5d3cb}.contact-links{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px}.contact-links a{border-bottom:1px solid #777970;padding-bottom:8px;font-size:12px;letter-spacing:.08em}.footer{padding:26px 0;display:flex;justify-content:space-between;gap:16px;font-size:10px;letter-spacing:.1em;color:#77766f}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.delay1{transition-delay:.12s}.delay2{transition-delay:.24s}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    @media(max-width:1000px) and (min-width:761px){.cert-grid{grid-template-columns:repeat(2,1fr)}.quote-grid{grid-template-columns:1.2fr 1fr}.quote{padding:28px}}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,560px)}.nav{height:68px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:22px 24px;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;gap:50px;padding:65px 0 80px;min-height:auto}.hero h1{font-size:clamp(54px,14vw,78px)}.portrait-wrap{justify-self:center;width:82%;max-width:340px}.portrait-note{left:-18px}.section-head,.about-grid{grid-template-columns:1fr;gap:18px}.award{grid-template-columns:1fr;gap:10px}.experience-card,.cert-grid,.quote-grid{grid-template-columns:1fr}.experience-media{min-height:180px}.experience-body{padding:25px}.quote{padding:26px}.subhead{margin-top:60px}.section-head{margin-bottom:36px}.section-no{padding-top:0}.focus-grid,.projects,.education-grid{grid-template-columns:1fr}.focus-card{min-height:190px}.skill-grid{grid-template-columns:repeat(2,1fr)}section{padding:78px 0}.project-art{height:210px}.footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:95%">
+    <a class="brand" href="#home">ASHWIN CHIDAMBARAM</a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+  <div class="wrap" id="home">
+    <section class="hero" style="border:0">
+      <div class="reveal">
+        <div class="eyebrow">Psychology · Learning · Research</div>
+        <h1>Understanding<br><em>People.</em><br>Developing<br>Potential.</h1>
+        <div class="hero-sub">Cluster Trainer @ Ramraj Cotton · <span class="keep-case">M.Sc.</span> HRD Psychology · Behavior-First L&amp;D</div>
+        <p class="hero-copy">I design practical, measurable workplace learning rooted in HRD psychology—currently driving training and capability-building initiatives across 28 retail stores in the Coimbatore region.</p>
+        <div class="actions"><a class="btn primary" href="#work">Explore my work ↗</a><a class="btn" href="assets/ashwin_chidambaram_resume.pdf" target="_blank" rel="noopener">Download resume ↓</a></div>
+      </div>
+      <div class="portrait-wrap reveal delay1">
+        <div class="portrait">
+          <img src="assets/ashwin-portrait.jpg" alt="Portrait of Ashwin Chidambaram" onerror="this.style.display='none'">
+        </div>
+        <div class="portrait-note">Curiosity · Clarity · Growth</div>
+      </div>
+    </section>
+  </div>
+  <div class="ticker"><div class="ticker-track"><div class="ticker-group"><span>HUMAN BEHAVIOUR</span><b>✳</b><span>LEARNING &amp; DEVELOPMENT</span><b>✳</b><span>RESEARCH &amp; INSIGHT</span><b>✳</b><span>HUMAN BEHAVIOUR</span><b>✳</b><span>LEARNING &amp; DEVELOPMENT</span><b>✳</b><span>RESEARCH &amp; INSIGHT</span><b>✳</b></div><div class="ticker-group" aria-hidden="true"><span>HUMAN BEHAVIOUR</span><b>✳</b><span>LEARNING &amp; DEVELOPMENT</span><b>✳</b><span>RESEARCH &amp; INSIGHT</span><b>✳</b><span>HUMAN BEHAVIOUR</span><b>✳</b><span>LEARNING &amp; DEVELOPMENT</span><b>✳</b><span>RESEARCH &amp; INSIGHT</span><b>✳</b></div></div></div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">01 / ABOUT</div><h2>A journey shaped by <em>curiosity about people.</em></h2></div>
+    <div class="about-grid">
+      <div class="about-aside reveal">Psychology as a way of understanding people — and development as a way of helping them grow.</div>
+      <div class="reveal delay1"><p class="lead">My journey began with a curiosity about people — how they think, behave, learn and grow.</p>
+        <p class="bodycopy">That curiosity led me to pursue Psychology, eventually specialising in Human Resource Development Psychology at the University of Madras. Over time, my interests expanded beyond academic understanding into the practical application of psychology.</p>
+        <p class="bodycopy">Through my experience in Learning & Development, I have engaged with employee learning, training facilitation and organisational development in a real-world environment. Alongside my professional journey, research continues to shape how I think and learn.</p>
+        <p class="bodycopy">I see Psychology, Learning & Development and Research not as separate interests, but as interconnected ways of understanding people and creating meaningful development.</p>
+      </div>
+    </div>
+    <div class="focus-grid">
+      <article class="focus-card reveal"><div class="num">01</div><h3>Psychology & Human Behaviour</h3><p>Understanding the psychological processes that shape behaviour, wellbeing, individual differences and human potential.</p></article>
+      <article class="focus-card reveal delay1"><div class="num">02</div><h3>Learning & Development</h3><p>Applying psychological perspectives to employee learning, training experiences and professional development.</p></article>
+      <article class="focus-card reveal delay2"><div class="num">03</div><h3>Research & Knowledge</h3><p>Exploring questions, examining evidence and connecting psychological research with practical applications.</p></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">02 / EXPERIENCE</div><h2>Learning in <em>practice.</em></h2></div>
+    <div class="experience-list">
+      <article class="experience-card reveal">
+        <div class="experience-media" aria-hidden="true"><div class="art-type">Ramraj<br><em>Cotton.</em></div></div>
+        <div class="experience-body">
+          <div class="date">AUG 2026 — PRESENT</div><h3>Cluster Trainer</h3><div class="company">Ramraj Cotton / Venilla Clothing · Coimbatore</div>
+          <p>Delivering Learning &amp; Development interventions across 28 retail stores in the Coimbatore region (Gudalur/Ooty to South Udumalpet).</p>
+          <details><summary>View role highlights</summary>
+            <ul>
+              <li>Designed and deployed an OJT tracker and induction framework now used across new-joiner onboarding to improve learning visibility and progress tracking.</li>
+              <li>Lead grooming standards, CRM, visual merchandising, product knowledge, and sales-capability training for frontline associates and store managers.</li>
+              <li>Embed the structured GUEST customer-service methodology (Greet, Understand, Engage, Solve &amp; Suggest, Transact &amp; Thank) into day-to-day frontline behaviour.</li>
+              <li>Partner cross-functionally with Store Managers and HR to identify skill gaps and drive targeted interventions.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+      <article class="experience-card reveal">
+        <div class="experience-media" aria-hidden="true"><div class="art-type">Larsen<br><em>&amp;</em> Toubro.</div></div>
+        <div class="experience-body">
+          <div class="date">DEC 2025 — MAR 2026</div><h3>Training &amp; Development Intern</h3><div class="company">Larsen &amp; Toubro (Heavy Civil Infrastructure IC) · Chennai</div>
+          <p>Contributed to Training &amp; Development and employee engagement initiatives at a large-scale infrastructure organization.</p>
+          <details><summary>View role highlights</summary>
+            <ul>
+              <li>Supported MIS management, LMS training data handling, and seamless coordination of training programs.</li>
+              <li>Assisted with employee engagement initiatives, HR operations, and learning events.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+      <article class="experience-card reveal">
+        <div class="experience-media" aria-hidden="true"><div class="art-type">Flatirons<br><em>Solutions.</em></div></div>
+        <div class="experience-body">
+          <div class="date">APR 2025 — JUN 2025</div><h3>Human Resources Intern</h3><div class="company">Flatirons Solutions · Chennai</div>
+          <p>Hands-on experience in end-to-end recruitment, candidate management, and day-to-day HR coordination.</p>
+          <details><summary>View role highlights</summary>
+            <ul>
+              <li>Involved in sourcing, screening, coordinating interviews, and assisting with onboarding.</li>
+              <li>Gained exposure to payroll processes, exit interviews, and overall HR operations.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+      <article class="experience-card reveal">
+        <div class="experience-media" aria-hidden="true"><div class="art-type">SIMTA<br><em>Clear Coats.</em></div></div>
+        <div class="experience-body">
+          <div class="date">JUN 2023</div><h3>Human Resources Intern</h3><div class="company">SIMTA Clear Coats Pvt. Ltd. · Coimbatore</div>
+          <p>Completed a 10-day internship developing foundational skills in HR operations, employee engagement, and workplace communication.</p>
+          <details><summary>View role highlights</summary>
+            <ul>
+              <li>Contributed actively to assigned HR tasks while collaborating with industry professionals.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+      <article class="experience-card reveal">
+        <div class="experience-media" aria-hidden="true"><div class="art-type">Royal<br><em>Rehabilitation.</em></div></div>
+        <div class="experience-body">
+          <div class="date">JUN 2023</div><h3>Clinical Psychology Intern</h3><div class="company">Royal Rehabilitation and Training Centre · Coimbatore</div>
+          <p>Completed Industrial Exposure Training (IET) as part of the B.Sc. Psychology curriculum at Sri Krishna Arts and Science College.</p>
+          <details><summary>View role highlights</summary>
+            <ul>
+              <li>Conducted clinical interviews with clients under the supervision of Dr. R. Abubakkar Sithikh, Director of the Centre.</li>
+              <li>Practically administered and interpreted the Mental Status Examination (MSE).</li>
+              <li>Gained exposure in handling violent patients, history taking, psychological report writing, and maintaining therapeutic boundaries.</li>
+              <li>Supervised academic internship exposure; not independent clinical practice.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </div></section>
+
+  <div class="ticker reverse"><div class="ticker-track"><div class="ticker-group"><span>OJT &amp; INDUCTION DESIGN</span><b>✳</b><span>GUEST SERVICE COACHING</span><b>✳</b><span>CAPABILITY BUILDING</span><b>✳</b><span>EMPLOYEE ENGAGEMENT</span><b>✳</b><span>OJT &amp; INDUCTION DESIGN</span><b>✳</b><span>GUEST SERVICE COACHING</span><b>✳</b><span>CAPABILITY BUILDING</span><b>✳</b><span>EMPLOYEE ENGAGEMENT</span><b>✳</b></div><div class="ticker-group" aria-hidden="true"><span>OJT &amp; INDUCTION DESIGN</span><b>✳</b><span>GUEST SERVICE COACHING</span><b>✳</b><span>CAPABILITY BUILDING</span><b>✳</b><span>EMPLOYEE ENGAGEMENT</span><b>✳</b><span>OJT &amp; INDUCTION DESIGN</span><b>✳</b><span>GUEST SERVICE COACHING</span><b>✳</b><span>CAPABILITY BUILDING</span><b>✳</b><span>EMPLOYEE ENGAGEMENT</span><b>✳</b></div></div></div>
+
+  <section id="research"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">03 / RESEARCH &amp; AWARDS</div><h2>Questions worth <em>exploring.</em></h2></div>
+    <div class="projects" id="work">
+      <article class="project reveal"><div class="project-art"><div class="art-type">Mindfulness.<br><em>Resilience.</em><br>Wellbeing.</div></div><div class="project-content"><div class="project-meta">Research · Psychology</div><h3>Mindfulness, Resilience & Mental Health</h3><p>A comparative dissertation exploring mindfulness, resilience, mental health and fatigue among yoga practitioners, gym-goers, cardio exercisers, and non-exercisers.</p></div></article>
+      <article class="project reveal delay1"><div class="project-art"><div class="art-type">Learning<br><em>in</em> Practice.</div></div><div class="project-content"><div class="project-meta">Professional Experience · L&D</div><h3>Employee Learning & Training</h3><p>Induction, product knowledge, training facilitation and employee learning initiatives in a retail environment.</p></div></article>
+      <article class="project reveal"><div class="project-art"><div class="art-type">Research<br><em>&</em> Recognition.</div></div><div class="project-content"><div class="project-meta">Achievement · Research</div><h3>Research & Academic Recognition</h3><p>Research contributions and academic recognition, including an ICSSR New Delhi Best Paper Award (Feb 2025).</p></div></article>
+      <article class="project reveal delay1"><div class="project-art"><div class="art-type">People.<br><em>Potential.</em><br>Progress.</div></div><div class="project-content"><div class="project-meta">Developing · Organisational Psychology</div><h3>Areas of Ongoing Exploration</h3><p>Exploring how psychological insights can inform employee wellbeing, workplace learning and meaningful organisational development.</p></div></article>
+    </div>
+    <h3 class="subhead reveal" id="awards">Honors <em>&amp; Awards</em></h3>
+    <div class="award-list">
+      <article class="award reveal"><div class="date">FEB 2025</div><div><h4>Best Paper Award</h4><div class="company">Issued by Vignan’s Foundation for Science, Technology &amp; Research (VFSTR) · Associated with University of Madras</div><p>Awarded Best Paper at the National Conference on Mental Health and Well-being among Youth: A Catalyst for Vision-Viksit Bharat@2047, sponsored by the Indian Council of Social Science Research (ICSSR), New Delhi. Research focused on the influence of mind sound resonance technique and mindfulness meditation on cognitive and emotional well-being among youth.</p></div></article>
+      <article class="award reveal"><div class="date">JAN 2023</div><div><h4>Executive Member – Psychology Association</h4><div class="company">Sri Krishna Arts and Science College</div><p>Served in final year; assisted in planning and executing departmental events, workshops, and student engagement activities.</p></div></article>
+      <article class="award reveal"><div class="date">JAN 2022</div><div><h4>Association Secretary – Psychology Association</h4><div class="company">Sri Krishna Arts and Science College</div><p>Elected during second year of UG; organized academic events, coordinated student activities, and facilitated discussions on psychological topics.</p></div></article>
+      <article class="award reveal"><div class="date">JAN 2019</div><div><h4>School Pupil Leader (SPL)</h4><div class="company">Pon Vidya Mandir, Karur (CBSE)</div><p>Elected during 11th standard; led school-wide initiatives, coordinated student activities, and represented the student body in administrative discussions.</p></div></article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">04 / EDUCATION</div><h2>Grounded in learning. <em>Driven by inquiry.</em></h2></div>
+    <div class="education-grid">
+      <article class="edu reveal"><div class="tag">Postgraduate</div><h3>M.Sc. Human Resource Development Psychology</h3><p>Department of Psychology, University of Madras<br>Aug 2024 – May 2026<br>Research Club President (2025–2026)</p></article>
+      <article class="edu reveal delay1"><div class="tag">Undergraduate</div><h3>B.Sc. Psychology</h3><p>Sri Krishna Arts &amp; Science College, Coimbatore<br>Aug 2021 – May 2024<br>First Class with Distinction · 83%</p></article>
+    </div>
+  </div></section>
+
+  <section id="certifications"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">05 / CERTIFICATIONS</div><h2>Always <em>learning.</em></h2></div>
+    <div class="cert-grid">
+      <article class="cert reveal"><div class="date">JUL 2025</div><h3>A Complete Guide to Cultivating Diversity, Promoting Equity, and Fostering a Culture of Inclusion (DEI)</h3><p>Udemy</p><p class="cert-skills"><span>Skills: DEI, Inclusive Leadership</span></p></article>
+      <article class="cert reveal"><div class="date">JUN 2025</div><h3>Naukri Maestro Recruiter</h3><p>Naukri.com</p><p class="cert-id">ID: NMRP-0625-123580</p><p class="cert-skills"><span>Skills: Talent Acquisition, Strategic Recruitment Planning</span></p></article>
+      <article class="cert reveal"><div class="date">MAR 2025</div><h3>HR Guidelines Everyone Should Know (SHRM, HRCI &amp; NASBA Certified)</h3><p>LinkedIn Learning Community</p><p class="cert-id">ID: 1818122fl2ec37d9a005e422acd26d9ce0302626023f3559aa8cb45b27f52c16</p><p class="cert-skills"><span>Skills: HR Transformation, HRM</span></p></article>
+      <article class="cert reveal"><div class="date">FEB 2025</div><h3>Navigating Employee Relations as an HR Professional (SHRM &amp; HRCI Certified)</h3><p>LinkedIn Learning Community</p><p class="cert-id">ID: 51a684e535a32479cec7574dbeflded84912208de201effe4bce694d3da14734</p><p class="cert-skills"><span>Skills: Employee Engagement, Conflict Management</span></p></article>
+      <article class="cert reveal"><div class="date">MAR 2024</div><h3>Participant – 12th International Conference on Cognitive Computing</h3><p>Sri Krishna Arts and Science College</p><p class="cert-skills"><span>Skills: Conference Presentations, Communication</span></p></article>
+      <article class="cert reveal"><div class="date">DEC 2023</div><h3>SPSS for Psychological Research Workshop</h3><p>Rathinam Global University</p><p class="cert-skills"><span>Skills: SPSS Statistics, Statistical Analysis</span></p></article>
+      <article class="cert reveal"><div class="date">NOV 2023</div><h3>Cognitive Behavioral Therapy (CBT) Practitioner Certification</h3><p>International Association of Therapists (IAOTH)</p><p class="cert-skills"><span>Skills: Psychological Assessment, CBT</span></p></article>
+      <article class="cert reveal"><div class="date">JUN 2023</div><h3>Talent Enhancement Course: Career Guidance <span class="nowrap">(30-hr)</span></h3><p>Sri Krishna Arts and Science College</p><p class="cert-skills"><span>Skills: Professional Communication, Personal Branding</span></p></article>
+      <article class="cert reveal"><div class="date">FEB 2023</div><h3>Foundations of Positive Psychology Specialization</h3><p>University of Pennsylvania</p><p class="cert-id">ID: 3DPB8KS288UA</p><p class="cert-skills"><span>Skills: Well-being, Resilience</span></p></article>
+      <article class="cert reveal"><div class="date">DEC 2022</div><h3>Psychological First Aid</h3><p>Johns Hopkins University</p><p class="cert-id">ID: R56BVX94UHVJ</p><p class="cert-skills"><span>Skills: Crisis Support, Active Listening</span></p></article>
+      <article class="cert reveal"><div class="date">SEP 2022</div><h3>Consumer Psychology <span class="nowrap">(8-week NPTEL-Swayam)</span></h3><p>NPTEL</p><p class="cert-skills"><span>Skills: Consumer Behavior</span></p></article>
+      <article class="cert reveal"><div class="date">MAR 2022</div><h3>Stress and Conflict Management in HR <span class="nowrap">(30-hr)</span></h3><p>Sri Krishna Arts and Science College</p><p class="cert-skills"><span>Skills: Conflict Resolution, HRM</span></p></article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">06 / COMPETENCIES</div><h2>Areas I work <em>across.</em></h2></div>
+    <div class="skill-grid reveal"><div class="skill">Training Course Development</div><div class="skill">Human Capital Management</div><div class="skill">Learning &amp; Development</div><div class="skill">OJT &amp; Induction Design</div><div class="skill">GUEST Service Coaching</div><div class="skill">Capability Building</div><div class="skill">Employee Engagement</div><div class="skill">Organizational Development</div><div class="skill">Talent Acquisition</div><div class="skill">SPSS &amp; Statistical Analysis</div><div class="skill">Psychological Research</div><div class="skill">Academic Writing</div></div>
+  </div></section>
+
+  <section id="recommendations"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">07 / RECOMMENDATIONS</div><h2>In the words of <em>others.</em></h2></div>
+    <div class="quote-grid">
+      <figure class="quote reveal"><blockquote>“I’ve had the absolute pleasure of working with Ashwin during his internship with the Learning &amp; Development team at HCI IC over the past three months, and he has truly been a wonderful addition to the team. His enthusiasm is infectious, and his eagerness to learn and contribute stands out every single day. He doesn’t just complete tasks, he takes ownership, asks the right questions, and approaches his work with genuine passion and commitment. Ashwin has added strong value through his support in MIS management, LMS training data handling, and seamless coordination of training programs. He is dependable, detail-oriented, and quick to adapt to new systems and responsibilities. Beyond his work, his calm composure and ever-smiling presence bring a positive energy to the team, making collaboration effortless and enjoyable. I’m confident he has a bright future ahead and will continue to make a meaningful impact wherever he goes.”</blockquote><figcaption><b>Ashitha E V R</b>Lead Talent Development | Heavy Civil Infrastructure IC<br>Managed Ashwin directly · Feb 23, 2026</figcaption></figure>
+      <figure class="quote short reveal delay1"><blockquote>“Mr. Ashwin C is an enthusiastic and capable person, with whom I have had thought-provoking conversations. I believe that he will be an asset to any organization he works in.”</blockquote><figcaption><b>Dr. G. R. Shyam Ragav</b>Head of the Department @ RVS CAS | Consultant Psychologist<br>Ashwin’s Teacher · May 30, 2025</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section id="contact" class="contact"><div class="wrap">
+    <div class="section-head reveal"><div class="section-no">08 / CONTACT</div><h2>Let's make room for <em>meaningful conversations.</em></h2></div>
+    <p class="contact-copy reveal">Curiosity drives understanding. Knowledge enables growth. I'm open to thoughtful conversations, research collaborations and professional opportunities across Psychology, Learning & Development and related fields.</p>
+    <div class="contact-links reveal"><a href="mailto:kkcashwin123@gmail.com">EMAIL ↗</a><a href="https://www.linkedin.com/in/ashwin-c-" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="#home">BACK TO TOP ↑</a></div>
+  </div></section>
+</main>
+<footer class="wrap footer"><span>© <span id="year"></span> ASHWIN CHIDAMBARAM</span><span>PSYCHOLOGY · LEARNING · RESEARCH</span><a href="#home">BACK TO TOP ↑</a></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.textContent=open?'×':'☰'});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const progress=document.getElementById('progress');
+  const updateProgress=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.transform=`scaleX(${max>0?Math.min(1,Math.max(0,scrollY/max)):0})`};
+  addEventListener('scroll',updateProgress,{passive:true});
+  new ResizeObserver(updateProgress).observe(document.documentElement);
+  updateProgress();
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
